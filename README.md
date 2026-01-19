@@ -1,4 +1,4 @@
-## AI - Assisted Credit Risk & Decision Support Analysis
+## Portfolio Performance & Risk Analysis – Reporting & Insights
 ## Project Scope
 This project is designed as a business analysis and decision support exercise. It focuses on descriptive analysis, segmentation and explainable risk indicators.
 ## Out of Scope:
